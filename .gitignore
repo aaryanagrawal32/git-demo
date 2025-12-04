@@ -1,0 +1,13 @@
+# --- C++ ---
+*.exe
+*.o
+*.out
+*.dll
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Windows Junk ---
+Thumbs.db
